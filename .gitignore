@@ -1,0 +1,24 @@
+# build artifacts
+target/
+**/target/
+
+# secrets / local config
+.env
+**/.env
+
+# runtime output
+*.log
+events.ndjson
+**/events.ndjson
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# task scratch (local notes)
+tasks/
+
+# the spec the project was built from
+readthis.rtf
+readytobuild.pdf
